@@ -11,6 +11,7 @@ go get -u github.com/avindra/dirp
  * [fzf](https://github.com/junegunn/fzf)
    - This program respects the author intent to keep fzf a standalone program
    - Binding `fzf` directly is possible with a small patch, but again it goes against the will of the fzf creator
+   - `fzf` is a useful package to have standalone, so that you can compose additional filters 
  * `find`
    - Part of coreutils, generally included widely on various base systems
 

@@ -6,6 +6,14 @@ There are two ways to obtain `dirp` right now:
 go get -u github.com/avindra/dirp
 ```
 
-## Package manager
+## Dependencies
 
-openSUSE Tumbleweed users can find [an RPM here](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed).
+ * [fzf](https://github.com/junegunn/fzf)
+   - This program respects the author intent to keep fzf a standalone program
+   - Binding `fzf` directly is possible with a small patch, but again it goes against the will of the fzf creator
+ * `find`
+   - Part of coreutils, generally included widely on various base systems
+
+## Install from a package manager
+
+[A Linux RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed is available now, with Fedora 33 soon and others on the way.

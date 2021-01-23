@@ -20,4 +20,4 @@ Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), wh
 
 Users should not call `dirp` directly. Doing so only reveals how the program works. If you check the output from `dirp` when invoked directly, you always see a file path of some kind after making a choice.
 
-Future versions of `dirp` may add special behavior for direct invocation, but right now, there is simply no use for it. That is, always use `dir`, the shell function, as your entrypoint to the `dirp` software.
+Future versions of `dirp` may add special behavior for direct invocation, but right now, there is simply no use for it. That is, always use `dir`, the shell function, as your entrypoint to the `dirp` software. See [Design](https://github.com/avindra/dirp/wiki/Design) for more detail on the implementation being a function.

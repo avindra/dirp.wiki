@@ -16,3 +16,16 @@ Games|/mnt/space/Games
 shared memory|/dev/shm
 temp|/tmp
 ```
+
+## Shell profile config
+
+Hooks exist for Bash and Fish.
+
+The contract to use the program is to install a small hook in your shell profile. Here are the usage patterns for various shells:
+
+ * Fish shell: `dirp hook | source`
+ * Traditional shells: `export "$(dirp hook bash)"`
+
+:information_source:  The Bash hook is probably compatible with a number of other shells such as Dash and ZSH, but this hasn't been tested.
+
+:information_source:  In Bash and other POSIX shells, some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed and replaced with the `dir` entrypoint for this program.

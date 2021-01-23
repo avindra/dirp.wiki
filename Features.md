@@ -16,7 +16,7 @@ It's a fast way one might change their working directory to another of the commo
 
 ## Notes
 
-Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), which means you can use `cd -` or `popd` to get back to the folder you were in before.
+Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), which means you can use `popd` to get back to the folder you were in before (or `cd -`, for those keeping track).
 
 Users should not call `dirp` directly. Doing so only reveals how the program works. If you check the output from `dirp` when invoked directly, you always see a file path of some kind after making a choice.
 

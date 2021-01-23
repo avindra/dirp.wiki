@@ -18,3 +18,8 @@ go get -u github.com/avindra/dirp
 ## Install from a package manager
 
 [A Linux RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed is available now, with Fedora 33 soon and others on the way.
+
+
+## Setup
+
+After installing `dirp`, you'll want to [configure](https://github.com/avindra/dirp/wiki/Config) it next.

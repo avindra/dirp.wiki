@@ -1,6 +1,8 @@
 ## Configuration
 
-The default config is expected to be at `~/.config/dir/list`.
+The config is expected at `~/.config/dir/list`.
+
+Users can run `dir cfg` to edit the file after it's been created.
 
 A sample with the intended usage/spec is available below:
 

@@ -18,7 +18,7 @@ The driller (using `find`) will locate every shallow subdirectory from the speci
 
 ## Adding bookmarks
 
-Right now, the only way to add bookmarks is by editing the config file. The command interpreter can facilitate bookmarks via routine invocations.
+Right now, the only way to add bookmarks is by editing the config file. The command interpreter should be modified to facilitate bookmarks via routine invocations.
 
 The remaining design consideration is to provide a suitable interface for specifying the folder's label.
 

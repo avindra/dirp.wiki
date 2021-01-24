@@ -7,3 +7,11 @@ Quick links for users:
  * [Config](https://github.com/avindra/dirp/wiki/Config)
 
 See sidebar for other areas of interest regarding program design.
+
+## Demo
+
+Users who want to try dirp can try it in the Browser courtesy of [jslinux](https://bellard.org/jslinux/):
+
+https://vfsync.org/vm.html?guest_url=https://vfsync.org/u/avindra/pub
+
+TODO: self host the vms

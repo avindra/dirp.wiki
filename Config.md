@@ -23,8 +23,9 @@ Hooks exist for Bash and Fish.
 
 The contract to use the program is to install a small hook in your shell profile. Here are the usage patterns for various shells:
 
- * Fish shell: `dirp hook | source`
- * Traditional shells: `eval "$(dirp hook bash)"`
+ * Traditional shells: `eval "$(dirp hook)"`
+   - It has been tested to work with: Bash, BusyBox
+ * Fish shell: `dirp hook fish | source`
 
 :information_source:  The Bash hook is probably compatible with a number of other shells such as Dash and ZSH, but this hasn't been tested.
 

@@ -27,6 +27,6 @@ The contract to use the program is to install a small hook in your shell profile
    - It has been tested to work with: Bash, BusyBox
  * Fish shell: `dirp hook fish | source`
 
-:information_source:  The Bash hook is probably compatible with a number of other shells such as Dash and ZSH, but this hasn't been tested.
+:information_source:  The Bash hook may be compatible with additional shells like ZSH, but this hasn't been tested. Dash is currently not supported.
 
 :information_source:  In Bash and other POSIX shells, some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed and replaced with the `dir` entrypoint for this program.

@@ -28,6 +28,6 @@ Here are the usage patterns for various shells:
    - Not-Compat: ❌ Dash
    - Unk-Compat: ❓ ZSH
  * Fish shell: `dirp hook fish | source`
-   - tested/created with fish 3.1.2
+   - Compatible: ✅ fish >= 3.1.2
 
 :information_source: In some pre-configured shells, you might find an existing `dir` alias to `ls` as a convenience for DOS users. The hook will detect such entries and replace them with the entrypoints for `dirp` instead.

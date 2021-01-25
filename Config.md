@@ -19,8 +19,6 @@ temp|/tmp
 
 ## Shell profile config
 
-Hooks exist for Bash and Fish.
-
 The contract to use the program is to install a small hook in your shell profile. Here are the usage patterns for various shells:
 
  * Traditional shells: `eval "$(dirp hook)"`

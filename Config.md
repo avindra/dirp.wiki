@@ -1,10 +1,8 @@
 ## Configuration
 
-The config is expected at `~/.config/dir/list`.
+The config is expected at `~/.config/dir/list`. See the next section for a script that creates a basic config file.
 
-Users can run `dir cfg` to edit the file after it's been created.
-
-A sample with the intended usage/spec is available below:
+Here is a sample with the intended usage/spec:
 
 ```sh
 # Downloads (disk)|/mnt/hdd300/Downloads  <-- comments are supported (MUST be 1st char in line)

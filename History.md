@@ -1,11 +1,10 @@
-:warning:  The following docs are archival and do not apply to the existing `dirp` program.
+:warning:  The following docs are archival and do not apply to the existing `dirp` program :warning: 
 
 ---
 
-Previously, the core code was implemented in `Bash`. Soon, it became apparent that a new data format would be of great convenience for porting to a new shell. Bash ended up having two `cut`s after this change, so it has since been transitioned 100% to the Fish shell language. Also, the design remains intact, so: 
+Previously, the core code was implemented in `Bash`. The notes on the Bash implementation can be found here. `dir`, in its original form, was enormously simple and easy to write due to Bash's built-in support for `map`. However, MacOS's Bash is permanently stuck on 3 due to software licensing incompatibilities. Furthermore, implementing `dirp` in any particular shell language necessitates having that shell being installed on the system.
 
- * Porting to new shells should be easy
- * The majority of the code is defined in one coherent middleware
+At some point, it became clear that the Bash maps prevented using the features consistently from other shells like Fish. Thus, the config file as it exists today was born, so that multiple shells could reference the same data.
 
 ### Lazy man's Bash configuration
 

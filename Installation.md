@@ -1,19 +1,18 @@
-There a few ways to obtain `dirp` right now:
+Users will need to build `dirp` from source at this time. Some software packages exist (see Compatibility).
+
+`dirp` depends primarily on the binary/package [`fzf`](https://github.com/junegunn/fzf), which must be installed beforehand if you are installing `dirp` from source (i.e., using `go build` or `go get`).
+
+<!--
+
+:warning:  Binding `fzf` directly is possible with a small patch. However, `dirp` respects the author intent to keep fzf a standalone program by declaring it to be a dependency rather than polymerizing it into the build.
+
+-->
 
 ## Go
 
 ```sh
 go get -u github.com/avindra/dirp
 ```
-
-## Dependencies
-
- * [fzf](https://github.com/junegunn/fzf)
-   - `dirp` respects the author intent to keep fzf a standalone program
-   - Binding `fzf` directly is possible with a small patch, but again it goes against the will of the fzf creator
-   - `fzf` is a useful package to have standalone for composing bespoke filters in your scripts 
- * `find`
-   - Part of coreutils, generally included widely on various base systems
 
 ## Setup
 

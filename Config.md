@@ -24,9 +24,9 @@ The contract to use the program is to install a small hook in your shell profile
 Here are the usage patterns for various shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
-   - Compatible: Bash, BusyBox
-   - Not-Compat: Dash
-   - Unk-Compat: ZSH
+   - Compatible: ✅ Bash, BusyBox
+   - Not-Compat: ❌ Dash
+   - Unk-Compat: ❓ ZSH
  * Fish shell: `dirp hook fish | source`
    - tested/created with fish 3.1.2
 

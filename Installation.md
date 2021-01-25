@@ -16,7 +16,7 @@ go get -u github.com/avindra/dirp
 
 ## Setup
 
-After installing `dirp`, you'll want to [configure](https://github.com/avindra/dirp/wiki/Config) it next.
+After installing the `dirp` binary, you'll want to [configure](https://github.com/avindra/dirp/wiki/Config) it next.
 
 ## Compatibility
 

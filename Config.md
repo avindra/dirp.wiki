@@ -19,7 +19,9 @@ temp|/tmp
 
 ## Shell profile config
 
-The contract to use the program is to install a small hook in your shell profile. Here are the usage patterns for various shells:
+The contract to use the program is to install a small hook in your shell profile. It is also the only way users should ever directly reference the `dirp` binary.
+
+Here are the usage patterns for various shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
    - It has been tested to work with: Bash, BusyBox

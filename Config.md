@@ -25,8 +25,9 @@ Here are the usage patterns for various shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
    - It has been tested to work with: Bash, BusyBox
+   - It is not compatible with Dash
+   - ZSH compatibility is unknown
  * Fish shell: `dirp hook fish | source`
-
-:information_source:  The Bash hook may be compatible with additional shells like ZSH, but this hasn't been tested. Dash is currently not supported.
+   - tested/created with fish 3.1.2
 
 :information_source:  In Bash and other POSIX shells, some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed and replaced with the `dir` entrypoint for this program.

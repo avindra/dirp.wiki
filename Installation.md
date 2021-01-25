@@ -15,11 +15,21 @@ go get -u github.com/avindra/dirp
  * `find`
    - Part of coreutils, generally included widely on various base systems
 
-## Install from a package manager
-
-[A Linux RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed is available now, with Fedora 33 soon and others on the way.
-
-
 ## Setup
 
 After installing `dirp`, you'll want to [configure](https://github.com/avindra/dirp/wiki/Config) it next.
+
+## Compatibility
+
+### Linux
+
+`dirp` was created on and for Linux. There are some development repos where you can grab it right now:
+
+ * [openSUSE Tumbleweed RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed
+ * Fedora 33 and other ports possible by reusing `.spec` file
+
+### MacOS
+
+On MacOS, `dirp` was tested using `go` to produce a binary and was determined to be compatible.
+
+No homebrew package exists at this time.

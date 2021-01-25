@@ -16,7 +16,9 @@ go get -u github.com/avindra/dirp
 
 ## Setup
 
-After installing the `dirp` binary, you'll want to [configure](https://github.com/avindra/dirp/wiki/Config) it next.
+After installing the `dirp` binary, [configure](https://github.com/avindra/dirp/wiki/Config) your shell profile with the relevant `dirp hook`.
+
+Upon reloading your shell, the `dir` function will now be defined and ready for use.
 
 ## Compatibility
 

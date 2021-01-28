@@ -10,7 +10,9 @@ Here are usage patterns for different shells:
    - Unk-Compat: ❓ ZSH
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
-
+ * Plan 9 shells: <code>eval `{dirp hook rc}</code>
+   - Compatible: ✅ rc
+   - Not-Compat: ❌ es
 
 ## Implementation details
 

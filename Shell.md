@@ -5,9 +5,8 @@ To use `dirp`, you need to hook in your shell profile. This is also the only tim
 Here are usage patterns for different shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
-   - Compatible: ✅ Bash, BusyBox
+   - Compatible: ✅ Bash, BusyBox, ZSH
    - Not-Compat: ❌ Dash
-   - Unk-Compat: ❓ ZSH
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
  * Plan 9 shells

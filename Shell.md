@@ -5,13 +5,32 @@ To use `dirp`, you need to hook in your shell profile. This is also the only tim
 Here are usage patterns for different shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
-   - Compatible: ✅ Bash, BusyBox, ZSH
-   - Not-Compat: ❌ Dash
+   - Compatible: ✅ Bash, BusyBox, ZSH<sup>†</sup>, Dash
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
  * Plan 9 shells
    - Compatible: ✅ rc <code>eval `{dirp hook rc}</code>
    - Compatible: ✅ es <code>eval `{dirp hook es}</code>
+
+## <sup>†</sup>  ZSH compatibility
+
+ZSH is compatible, but only if existing `dir` aliases are removed. To do this, write `unalias dir` before adding the hook. The full install for ZSH looks like:
+
+```sh
+unalias dir &> /dev/null
+eval "$(dirp hook)"
+```
+
+Otherwise, ZSH (as of 5.8) will just throw this rather unhelpful error message:
+
+```
+(eval):7: defining function based on alias `dir'
+(eval):7: parse error near `()'
+```
+
+Unfortunately, when the hook is evaluated by ZSH, the ZSH parser bails out early, so our internal `unalias` call doesn't get a chance to run.
+
+A simple workaround for this is to require users to place the unalias call before the eval. This avoids the need to create a special ZSH hook.
 
 ## Implementation details
 

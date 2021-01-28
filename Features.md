@@ -24,8 +24,22 @@ The remaining design consideration is to provide a suitable interface for specif
 
 ## Notes
 
-Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), which means you can use `popd` to get back to the folder you were in before (or `cd -`, for those keeping track).
+---
+### Never invoke `dirp`
+---
 
 Users should not call `dirp` directly. Doing so only reveals how the program works. If you check the output from `dirp` when invoked directly, you always see a file path of some kind after making a choice.
 
+Perhaps the only legit use for direct invocation is calling `dirp cfg`, which shows the path to the config file. This is merely an accident, as it is an implementation detail for the `dir cfg` command.
+
 Future versions of `dirp` may add special behavior for direct invocation, but right now, there is simply no use for it. That is, always use `dir`, the shell function, as your entrypoint to the `dirp` software. See [Design](https://github.com/avindra/dirp/wiki/Design) for more detail on the implementation being a function.
+
+---
+### history preservation with `pushd`
+---
+
+Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd) where available, which means you can continuously use `popd` to trace your way back through the folders you were in before.
+
+As always, `cd -` can also be used as an alternative to `popd`. But note that `cd -` merely does a binary swap operation, whereas `popd` is a stack.
+
+The default behavior of this program is to preserve all of the folders on the stack, so that users can `popd` their way back to freedom.

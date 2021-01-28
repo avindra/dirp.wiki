@@ -10,7 +10,7 @@ Here are usage patterns for different shells:
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
  * Plan 9 shells
-   - Comptabile: ✅ rc <code>eval `{dirp hook rc}</code>
+   - Compatible: ✅ rc <code>eval `{dirp hook rc}</code>
    - Compatible: ✅ es <code>eval `{dirp hook es}</code>
 
 ## Implementation details

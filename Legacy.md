@@ -6,7 +6,7 @@ Previously, the core code was implemented in `Bash`. The notes on the Bash imple
 
 `dir`, in its original form, was enormously simple and easy to write due to [Bash 4's built-in support for `map`](https://stackoverflow.com/a/3467959/270302). However, MacOS's Bash is permanently stuck on 3 due to software licensing incompatibilities. Furthermore, implementing `dirp` in any particular shell language necessitates having the host shell packaged on the system.
 
-At some point, it became clear that the Bash maps prevented using the features consistently from other shells like Fish. Thus, the config file as it exists today was born, so that multiple shells could reference the same data.
+At some point, it became clear that the Bash maps prevented using the features consistently from other shells like Fish. Thus, the [Config](https://github.com/avindra/dirp/wiki/Config) file as it exists today was born, so that multiple shells could reference the same data.
 
 ### Lazy man's Bash configuration
 

@@ -1,8 +1,4 @@
-## dirp documentation
-
-See the footer for quick links for users.
-
-See sidebar for other areas of interest, including program design.
+## dirp: a directory picker, powered by fzf
 
 ## Demo
 

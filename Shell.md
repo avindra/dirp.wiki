@@ -34,5 +34,5 @@ A simple workaround for this is to require users to place the unalias call befor
 
 ## Implementation details
 
-In some pre-configured shells, you might find an existing `dir` alias to `ls` as a convenience for DOS users. The hook will detect such entries and replace them with the entrypoints for `dirp` instead.
+In some pre-configured shells, you might find an existing `dir` alias to `ls` as a convenience for DOS users. The hook will detect such entries and replace them with the entrypoints for `dirp` instead. `ZSH` users will have to do this manually (see note above).
 

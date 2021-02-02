@@ -24,7 +24,7 @@ Here are a few shell commands that can be used to scaffold a small starter confi
 ```sh
 cd
 mkdir -p .config/dir
-printf "Temp|/tmp\nRoot fs|/\nShared memory|/dev/shm" > .config/dir/list
+printf "Temp|/tmp\nRoot fs|/\nShared memory|/dev/shm" >> .config/dir/list
 ```
 
 After the config file exists, `dir cfg` can be used to edit the config without referencing the config location.

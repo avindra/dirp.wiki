@@ -1,4 +1,4 @@
-## dirp: a directory picker, powered by fzf
+## dirp: a directory picker, powered by [fzf](https://github.com/junegunn/fzf) and [find](https://www.gnu.org/software/findutils/)
 
 ## Demo
 

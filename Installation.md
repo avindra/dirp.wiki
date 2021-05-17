@@ -27,7 +27,7 @@ Upon reloading your shell, the `dir` function will now be defined and ready for 
 `dirp` was created on and for Linux. There are some development repos where you can grab it right now:
 
  * [openSUSE Tumbleweed RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed
- * Fedora 33 and other ports possible by reusing `.spec` file
+ * Fedora 33 and other ports possible by reusing the [`.spec` file](https://build.opensuse.org/package/view_file/home:avindra/dirp/dirp.spec)
 
 ### MacOS
 

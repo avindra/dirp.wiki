@@ -1,6 +1,6 @@
 ## Configuration
 
-The config is expected at `~/.config/dir/list`. See the next section for a script that creates a basic config file.
+The config is expected at `~/.config/dirp/list`. See the next section for a script that creates a basic config file.
 
 Here is a sample with the intended usage/spec:
 
@@ -23,8 +23,8 @@ Here are a few shell commands that can be used to scaffold a small starter confi
 
 ```sh
 cd
-mkdir -p .config/dir
-printf "Temp|/tmp\nRoot fs|/\nShared memory|/dev/shm" >> .config/dir/list
+mkdir -p .config/dirp
+printf "Temp|/tmp\nRoot fs|/\nShared memory|/dev/shm" >> .config/dirp/list
 ```
 
 After the config file exists, `dir cfg` can be used to edit the config without referencing the config location.

@@ -8,7 +8,7 @@ Here are usage patterns for different shells:
    - Compatible: ✅ Bash, BusyBox, ZSH<sup>†</sup>, Dash
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
- * Plan 9 shells
+ * Plan 9<sup>††</sup> shells
    - Compatible: ✅ rc <code>eval `{dirp hook rc}</code>
    - Compatible: ✅ es <code>eval `{dirp hook es}</code>
 
@@ -31,6 +31,10 @@ Otherwise, ZSH (as of 5.8) will just throw this rather unhelpful error message:
 Unfortunately, when the hook is evaluated by ZSH, the ZSH parser bails out early, so our internal `unalias` call doesn't get a chance to run.
 
 A simple workaround for this is to require users to place the unalias call before the eval. This avoids the need to create a special ZSH hook.
+
+## <sup>††</sup> Plan 9 support
+
+Support for `rc`, the Plan 9 shell was implemented using the [Rakitzis](https://github.com/rakitzis/rc) port. Compatibility with an actual Plan 9 system is not known, especially since 9 [does not have find](https://9p.io/wiki/plan9/Unix_to_Plan_9_command_translation/index.html), which is used in the driller feature.
 
 ## Implementation details
 

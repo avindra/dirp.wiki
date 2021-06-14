@@ -16,6 +16,8 @@ It's a quick way one can change their working directory to another among a list 
 
 The driller (using `find`) will locate every shallow subdirectory from the specified folder and present it to you.
 
+If only one directory exists, dirp will automatically switch to it, using the `-1` option of `fzf`.
+
 ## Adding bookmarks
 
 Right now, the only way to add bookmarks is by editing the [Config](https://github.com/avindra/dirp/wiki/Config) file. Assuming the `EDITOR` environment variable is set to your text editor, `dir cfg` can be used to pull up the config file. The command interpreter should be modified to facilitate bookmarks via routine invocations.

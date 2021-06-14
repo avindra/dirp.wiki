@@ -43,3 +43,5 @@ Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd) whe
 As always, `cd -` can also be used as an alternative to `popd`. But note that `cd -` merely does a binary swap operation, whereas `popd` is a stack.
 
 The default behavior of this program is to preserve all of the folders on the stack, so that users can `popd` their way back to freedom.
+
+Shells that support a <em>directory stack</em> come with a [`dirs`](https://unix.stackexchange.com/a/77081/63602) builtin. See `help dirs` for usage.

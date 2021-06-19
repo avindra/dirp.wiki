@@ -6,6 +6,7 @@ Users call the shell function `dir`, which delegates to `dirp` to select the fol
 
 ## Why bother
 
+ * Novel interface for quickly changing directories
  * Consistent interface to change directories
  * Test baseline capabilities of novel shells by implementing hooks for them
  * Encourage the practice of bookmarking directories in a config file

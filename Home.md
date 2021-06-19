@@ -1,4 +1,18 @@
-## dirp: a directory picker, powered by [fzf](https://github.com/junegunn/fzf) and [find](https://www.gnu.org/software/findutils/)
+## dirp
+
+## Description
+
+`dirp` is a ⚡ fast _directory picker_ for the command line (i.e., Unix shells).
+
+Under the hood, it calls upon [fzf](https://github.com/junegunn/fzf) and [find](https://www.gnu.org/software/findutils/) to get the job done.
+
+> **Warning**: after installing dirp, it may become one of your most frequently used commands.  Coming soon: GIF demo.
+
+
+## Requirements
+
+After installing `fzf`, you will just need `find` for the driller feature. This tool is already available under _coreutils_ in Linux distributions as well as _MacOS_.
+
 
 ## Demo
 

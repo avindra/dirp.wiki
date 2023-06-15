@@ -11,8 +11,10 @@ Users will need to build `dirp` from source at this time. Some software packages
 ## Go
 
 ```sh
-go get -u github.com/avindra/dirp
+GO111MODULE="off" go get -u github.com/avindra/dirp
 ```
+
+<!-- go get -u workaround via https://github.com/getgauge-contrib/gauge-go/issues/33#issuecomment-1148530688 -->
 
 ## Setup
 

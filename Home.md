@@ -11,7 +11,7 @@ Under the hood, it calls upon [fzf](https://github.com/junegunn/fzf) and [find](
 
 ## Requirements
 
-After installing `fzf`, you will just need `find` for the driller feature. This tool is already available under _coreutils_ in Linux distributions as well as _MacOS_.
+After installing `fzf`, you will just need `find` for the driller feature. This tool is generally included by [`findutils`](https://www.gnu.org/software/findutils/) in Linux distributions, as well as _MacOS_.
 
 
 ## Demo

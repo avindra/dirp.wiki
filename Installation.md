@@ -1,4 +1,4 @@
-Users will need to build `dirp` from source at this time. Some software packages exist (see Compatibility).
+Users will need to build `dirp` from source at this time. A software package is available for openSUSE (see _Compatibility_).
 
 `dirp` depends primarily on the binary/package [`fzf`](https://github.com/junegunn/fzf), which must be installed beforehand if you are installing `dirp` from source (i.e., using `go build` or `go get`).
 
@@ -30,13 +30,15 @@ Upon reloading your shell, the `dir` function will now be defined and ready for 
 
 ### Linux
 
-`dirp` was created on and for Linux. There are some development repos where you can grab it right now:
+[`dirp`](https://software.opensuse.org/package/dirp) was created on and for Linux. There is a development repo where you can grab it right now:
 
- * [openSUSE Tumbleweed RPM](https://build.opensuse.org/package/binaries/home:avindra/dirp/openSUSE_Tumbleweed) for openSUSE Tumbleweed
- * Fedora 33 and other ports possible by reusing the [`.spec` file](https://build.opensuse.org/package/view_file/home:avindra/dirp/dirp.spec)
+ * [openSUSE Tumbleweed binaries](https://build.opensuse.org/projects/home:avindra/packages/dirp/repositories/openSUSE_Tumbleweed/binaries) for openSUSE Tumbleweed. 
+    * Fedora 33 and other ports possible by reusing the [`.spec` file](https://build.opensuse.org/package/view_file/home:avindra/dirp/dirp.spec)
 
-### MacOS
+If you install via the package, you can skip manually configuring your shell with a relevant `dirp hook`.
 
-On MacOS, `dirp` was tested using `go` to produce a binary and was determined to be compatible.
+### macOS
+
+On macOS, `dirp` was tested using `go` to produce a binary and was determined to be compatible.
 
 No homebrew package exists at this time.

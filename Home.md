@@ -6,13 +6,12 @@
 
 Under the hood, it calls upon [fzf](https://github.com/junegunn/fzf) and [find](https://www.gnu.org/software/findutils/) to get the job done.
 
-> **Warning**: after installing dirp, it may become one of your most frequently used commands.  Coming soon: GIF demo.
+> **Warning**: after installing dirp, it may become one of your most frequently used commands.
 
 
 ## Requirements
 
-After installing `fzf`, you will just need `find` for the driller feature. This tool is generally included by [`findutils`](https://www.gnu.org/software/findutils/) in Linux distributions, as well as _MacOS_.
-
+After installing `fzf`, you will just need `find` for the driller feature. This tool is generally included on `macOS` and by [`findutils`](https://www.gnu.org/software/findutils/) in Linux distributions.
 
 ## Demo
 

@@ -8,11 +8,6 @@ Under the hood, it calls upon [fzf](https://github.com/junegunn/fzf) to get the 
 
 > **Warning**: after installing dirp, it may become one of your most frequently used commands.
 
-
-## Requirements
-
-After installing `fzf`, you will just need `find` for the driller feature. This tool is generally included on `macOS` and by [`findutils`](https://www.gnu.org/software/findutils/) in Linux distributions.
-
 ## Demo
 
 Users who want to try dirp can try it in the Browser courtesy of [jslinux](https://bellard.org/jslinux/).

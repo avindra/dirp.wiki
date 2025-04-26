@@ -2,7 +2,7 @@
 
 ## Description
 
-`dirp` is a ⚡ fast _directory picker_ for the command line (i.e., [Unix](https://dra.vin/vidya/comp/unix.html) shells).
+`dirp` is a ⚡ fast _directory picker_ for the command line (i.e., [Unix](https://dra.vin/vidya/comp/unix.html) shells and recently, Powershell).
 
 Under the hood, it calls upon [fzf](https://github.com/junegunn/fzf) and [find](https://en.wikipedia.org/wiki/Find_(Unix)) to get the job done.
 

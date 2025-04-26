@@ -11,6 +11,8 @@ Here are usage patterns for different shells:
  * Plan 9<sup>††</sup> shells
    - Compatible: ✅ rc <code>eval `{dirp hook rc}</code>
    - Compatible: ✅ es <code>eval `{dirp hook es}</code>
+ * Powershell: `dirp hook pwsh | Out-String | iex`
+   - Compatible: ✅ Powershell >= 7.5.0
 
 ## <sup>†</sup>  ZSH compatibility
 

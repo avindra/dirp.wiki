@@ -36,7 +36,7 @@ A simple workaround for this is to require users to place the unalias call befor
 
 ## <sup>††</sup> Plan 9 support
 
-Support for `rc`, the Plan 9 shell was implemented using the [Rakitzis](https://github.com/rakitzis/rc) port. Compatibility with an actual Plan 9 system is not known, especially since 9 [does not have find](https://9p.io/wiki/plan9/Unix_to_Plan_9_command_translation/index.html), which is used in the driller feature.
+Support for `rc`, the Plan 9 shell was implemented using the [Rakitzis](https://github.com/rakitzis/rc) port. Compatibility with an actual Plan 9 system is not known.
 
 ## Implementation details
 

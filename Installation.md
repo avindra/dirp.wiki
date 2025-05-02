@@ -42,3 +42,7 @@ If you install via the package, you can skip manually configuring your shell wit
 On macOS, `dirp` was tested using `go` to produce a binary and was determined to be compatible.
 
 No homebrew package exists at this time.
+
+### Windows
+
+Support for Windows has been added through creation of a PowerShell hook (`dirp hook pwsh`).

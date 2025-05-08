@@ -6,6 +6,7 @@ Here are usage patterns for different shells:
 
  * Traditional shells: `eval "$(dirp hook)"`
    - Compatible: ✅ Bash, BusyBox, ZSH<sup>†</sup>, Dash
+   - Incompatible: ❎ ksh
  * Fish shell: `dirp hook fish | source`
    - Compatible: ✅ fish >= 3.1.2
  * Plan 9<sup>††</sup> shells

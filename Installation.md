@@ -1,6 +1,6 @@
 Users will need to build `dirp` from source at this time. A software package is available for openSUSE (see _Compatibility_).
 
-`dirp` depends primarily on the binary/package [`fzf`](https://github.com/junegunn/fzf), which must be installed beforehand if you are installing `dirp` from source (i.e., using `go build` or `go get`).
+`dirp` depends primarily on the binary/package [`fzf`](https://github.com/junegunn/fzf), which must be installed beforehand if you are installing `dirp` from source (i.e., using `go build` or `go install`).
 
 <!--
 
